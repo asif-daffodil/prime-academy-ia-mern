@@ -1,0 +1,95 @@
+{
+  "users": [
+    {
+      "_id": "6b07be2d7f611b71e6f5b910",
+      "age": 40,
+      "name": "Garza Kerr",
+      "gender": "male",
+      "email": "garzakerr@corepan.com",
+      "phone": "+8801 (982) 569-3388",
+      "id": "fwxeV0zXA3g"
+    },
+    {
+      "_id": "6b07be2ddd7d36dbb2c28bf7",
+      "age": 24,
+      "name": "Angelica Spears",
+      "gender": "female",
+      "email": "angelicaspears@corepan.com",
+      "phone": "+8801 (857) 412-2570",
+      "id": "Q_GFBxm0IPc"
+    },
+    {
+      "_id": "6b07be2d094ad7257218ad55",
+      "age": 24,
+      "name": "Kimberley Cruz",
+      "gender": "female",
+      "email": "kimberleycruz@corepan.com",
+      "phone": "+8801 (889) 597-2832",
+      "id": "DZ-IrGOPvCI"
+    },
+    {
+      "_id": "6b07be2d7487e51d7d2fed75",
+      "age": 33,
+      "name": "Maricela Wooten",
+      "gender": "female",
+      "email": "maricelawooten@corepan.com",
+      "phone": "+8801 (873) 414-2448",
+      "id": "X9rl3VLPU0I"
+    },
+    {
+      "_id": "6b07be2d9a3dd21e763b3825",
+      "age": 23,
+      "name": "Selena Oneill",
+      "gender": "female",
+      "email": "selenaoneill@corepan.com",
+      "phone": "+8801 (978) 532-2955",
+      "id": "cfw2S_xAFoo"
+    },
+    {
+      "_id": "6b07be2d3dfb57e781f5ad46",
+      "age": 40,
+      "name": "Carter Moran",
+      "gender": "male",
+      "email": "cartermoran@corepan.com",
+      "phone": "+8801 (912) 415-3197",
+      "id": "Gyi6n7IMNNc"
+    },
+    {
+      "_id": "6b07be2dadffa9e00180b04e",
+      "age": 32,
+      "name": "Sabrina Hart",
+      "gender": "female",
+      "email": "sabrinahart@corepan.com",
+      "phone": "+8801 (901) 493-3389",
+      "id": "uo1-UqtdvOQ"
+    },
+    {
+      "_id": "6b07be2d92cc5f9c5a09c9d0",
+      "age": 21,
+      "name": "Clarice West",
+      "gender": "female",
+      "email": "claricewest@corepan.com",
+      "phone": "+8801 (807) 413-3633",
+      "id": "o5UXOrc1L-g"
+    },
+    {
+      "_id": "6b07be2d3db1adcf31a449a3",
+      "age": 36,
+      "name": "Lois York",
+      "gender": "female",
+      "email": "loisyork@corepan.com",
+      "phone": "+8801 (860) 471-3700",
+      "id": "O4g9T9C8YMk"
+    },
+    {
+      "_id": "6b07be2d8bfbbc16252da552",
+      "age": 25,
+      "name": "Alba Hahn",
+      "gender": "female",
+      "email": "albahahn@corepan.com",
+      "phone": "+8801 (980) 400-3021",
+      "id": "hsrgdIQ6xxw"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

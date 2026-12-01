@@ -1,0 +1,508 @@
+{
+  "students": [
+    {
+      "sName": "Afjal",
+      "sEmail": "afjal@gmail.com",
+      "gender": "Male",
+      "skills": [
+        "HTML",
+        "CSS"
+      ],
+      "id": "HW5GvWxaeJE"
+    },
+    {
+      "sName": "Shakib",
+      "sEmail": "shakib@gmail.com",
+      "gender": "Male",
+      "skills": [
+        "HTML",
+        "CSS",
+        "JS"
+      ],
+      "id": "GRARFoTxGYE"
+    },
+    {
+      "sName": "Demo Student 01",
+      "sEmail": "demo.student01@example.com",
+      "gender": "Male",
+      "skills": [
+        "HTML"
+      ],
+      "id": "pc0K-pDXuF4"
+    },
+    {
+      "sName": "Demo Student 02",
+      "sEmail": "demo.student02@example.com",
+      "gender": "Female",
+      "skills": [
+        "CSS"
+      ],
+      "id": "0ve8px5pKXs"
+    },
+    {
+      "sName": "Demo Student 03",
+      "sEmail": "demo.student03@example.com",
+      "gender": "Male",
+      "skills": [
+        "HTML",
+        "CSS",
+        "JS"
+      ],
+      "id": "4op629rZ0Vs"
+    },
+    {
+      "sName": "Demo Student 04",
+      "sEmail": "demo.student04@example.com",
+      "gender": "Female",
+      "skills": [
+        "HTML"
+      ],
+      "id": "oLdPunzMZtY"
+    },
+    {
+      "sName": "Demo Student 05",
+      "sEmail": "demo.student05@example.com",
+      "gender": "Male",
+      "skills": [
+        "CSS"
+      ],
+      "id": "xPDj9WdXItk"
+    },
+    {
+      "sName": "Demo Student 06",
+      "sEmail": "demo.student06@example.com",
+      "gender": "Female",
+      "skills": [
+        "HTML",
+        "CSS",
+        "JS"
+      ],
+      "id": "9c8Qt6iz0TM"
+    },
+    {
+      "sName": "Demo Student 07",
+      "sEmail": "demo.student07@example.com",
+      "gender": "Male",
+      "skills": [
+        "HTML"
+      ],
+      "id": "DFGpVPEW-2w"
+    },
+    {
+      "sName": "Demo Student 08",
+      "sEmail": "demo.student08@example.com",
+      "gender": "Female",
+      "skills": [
+        "CSS"
+      ],
+      "id": "k0SVvfl91S0"
+    },
+    {
+      "sName": "Demo Student 09",
+      "sEmail": "demo.student09@example.com",
+      "gender": "Male",
+      "skills": [
+        "HTML",
+        "CSS",
+        "JS"
+      ],
+      "id": "UGN3k2o979U"
+    },
+    {
+      "sName": "Demo Student 10",
+      "sEmail": "demo.student10@example.com",
+      "gender": "Female",
+      "skills": [
+        "HTML"
+      ],
+      "id": "mqvpVlPOx2Y"
+    },
+    {
+      "sName": "Demo Student 11",
+      "sEmail": "demo.student11@example.com",
+      "gender": "Male",
+      "skills": [
+        "CSS"
+      ],
+      "id": "4MqMsLV6eqw"
+    },
+    {
+      "sName": "Demo Student 12",
+      "sEmail": "demo.student12@example.com",
+      "gender": "Female",
+      "skills": [
+        "HTML",
+        "CSS",
+        "JS"
+      ],
+      "id": "m51EA9bU_XQ"
+    },
+    {
+      "sName": "Demo Student 13",
+      "sEmail": "demo.student13@example.com",
+      "gender": "Male",
+      "skills": [
+        "HTML"
+      ],
+      "id": "qcMILPOxcJA"
+    },
+    {
+      "sName": "Demo Student 14",
+      "sEmail": "demo.student14@example.com",
+      "gender": "Female",
+      "skills": [
+        "CSS"
+      ],
+      "id": "TbSJgGcEaeY"
+    },
+    {
+      "sName": "Demo Student 15",
+      "sEmail": "demo.student15@example.com",
+      "gender": "Male",
+      "skills": [
+        "HTML",
+        "CSS",
+        "JS"
+      ],
+      "id": "Xw9JYRI4AD0"
+    },
+    {
+      "sName": "Demo Student 16",
+      "sEmail": "demo.student16@example.com",
+      "gender": "Female",
+      "skills": [
+        "HTML"
+      ],
+      "id": "r4wf8IHBRZ4"
+    },
+    {
+      "sName": "Demo Student 17",
+      "sEmail": "demo.student17@example.com",
+      "gender": "Male",
+      "skills": [
+        "CSS"
+      ],
+      "id": "UXkAXGeGObQ"
+    },
+    {
+      "sName": "Demo Student 18",
+      "sEmail": "demo.student18@example.com",
+      "gender": "Female",
+      "skills": [
+        "HTML",
+        "CSS",
+        "JS"
+      ],
+      "id": "YEcdDQ9A02g"
+    },
+    {
+      "sName": "Demo Student 19",
+      "sEmail": "demo.student19@example.com",
+      "gender": "Male",
+      "skills": [
+        "HTML"
+      ],
+      "id": "sv0331oAu84"
+    },
+    {
+      "sName": "Demo Student 20",
+      "sEmail": "demo.student20@example.com",
+      "gender": "Female",
+      "skills": [
+        "CSS"
+      ],
+      "id": "RH_o0z6WiZs"
+    },
+    {
+      "sName": "Demo Student 21",
+      "sEmail": "demo.student21@example.com",
+      "gender": "Male",
+      "skills": [
+        "HTML",
+        "CSS",
+        "JS"
+      ],
+      "id": "G9j6eNUGhio"
+    },
+    {
+      "sName": "Demo Student 22",
+      "sEmail": "demo.student22@example.com",
+      "gender": "Female",
+      "skills": [
+        "HTML"
+      ],
+      "id": "tWbPUYp_4ic"
+    },
+    {
+      "sName": "Demo Student 23",
+      "sEmail": "demo.student23@example.com",
+      "gender": "Male",
+      "skills": [
+        "CSS"
+      ],
+      "id": "GyLMoQhMn8g"
+    },
+    {
+      "sName": "Demo Student 24",
+      "sEmail": "demo.student24@example.com",
+      "gender": "Female",
+      "skills": [
+        "HTML",
+        "CSS",
+        "JS"
+      ],
+      "id": "7NCVnItfK7k"
+    },
+    {
+      "sName": "Demo Student 25",
+      "sEmail": "demo.student25@example.com",
+      "gender": "Male",
+      "skills": [
+        "HTML"
+      ],
+      "id": "rsEZxmicsCQ"
+    },
+    {
+      "sName": "Demo Student 26",
+      "sEmail": "demo.student26@example.com",
+      "gender": "Female",
+      "skills": [
+        "CSS"
+      ],
+      "id": "RThcpY9MpXU"
+    },
+    {
+      "sName": "Demo Student 27",
+      "sEmail": "demo.student27@example.com",
+      "gender": "Male",
+      "skills": [
+        "HTML",
+        "CSS",
+        "JS"
+      ],
+      "id": "Qg3BKUUhOFs"
+    },
+    {
+      "sName": "Demo Student 28",
+      "sEmail": "demo.student28@example.com",
+      "gender": "Female",
+      "skills": [
+        "HTML"
+      ],
+      "id": "tL2fTOZ7_ps"
+    },
+    {
+      "sName": "Demo Student 29",
+      "sEmail": "demo.student29@example.com",
+      "gender": "Male",
+      "skills": [
+        "CSS"
+      ],
+      "id": "rkb0_9KBZcU"
+    },
+    {
+      "sName": "Demo Student 30",
+      "sEmail": "demo.student30@example.com",
+      "gender": "Female",
+      "skills": [
+        "HTML",
+        "CSS",
+        "JS"
+      ],
+      "id": "NGaF35NCmgw"
+    },
+    {
+      "sName": "Demo Student 31",
+      "sEmail": "demo.student31@example.com",
+      "gender": "Male",
+      "skills": [
+        "HTML"
+      ],
+      "id": "gxrrvX28hZI"
+    },
+    {
+      "sName": "Demo Student 32",
+      "sEmail": "demo.student32@example.com",
+      "gender": "Female",
+      "skills": [
+        "CSS"
+      ],
+      "id": "OY6WA1No598"
+    },
+    {
+      "sName": "Demo Student 33",
+      "sEmail": "demo.student33@example.com",
+      "gender": "Male",
+      "skills": [
+        "HTML",
+        "CSS",
+        "JS"
+      ],
+      "id": "l6Lg8IIIof4"
+    },
+    {
+      "sName": "Demo Student 34",
+      "sEmail": "demo.student34@example.com",
+      "gender": "Female",
+      "skills": [
+        "HTML"
+      ],
+      "id": "87QvXCSWbXI"
+    },
+    {
+      "sName": "Demo Student 35",
+      "sEmail": "demo.student35@example.com",
+      "gender": "Male",
+      "skills": [
+        "CSS"
+      ],
+      "id": "XALiaATYYws"
+    },
+    {
+      "sName": "Demo Student 36",
+      "sEmail": "demo.student36@example.com",
+      "gender": "Female",
+      "skills": [
+        "HTML",
+        "CSS",
+        "JS"
+      ],
+      "id": "nb2nGte6MjI"
+    },
+    {
+      "sName": "Demo Student 37",
+      "sEmail": "demo.student37@example.com",
+      "gender": "Male",
+      "skills": [
+        "HTML"
+      ],
+      "id": "xaNKcg3jZtU"
+    },
+    {
+      "sName": "Demo Student 38",
+      "sEmail": "demo.student38@example.com",
+      "gender": "Female",
+      "skills": [
+        "CSS"
+      ],
+      "id": "9G7cPglX5Pw"
+    },
+    {
+      "sName": "Demo Student 39",
+      "sEmail": "demo.student39@example.com",
+      "gender": "Male",
+      "skills": [
+        "HTML",
+        "CSS",
+        "JS"
+      ],
+      "id": "Zi8F5AwxzSI"
+    },
+    {
+      "sName": "Demo Student 40",
+      "sEmail": "demo.student40@example.com",
+      "gender": "Female",
+      "skills": [
+        "HTML"
+      ],
+      "id": "EDppbMOe4q4"
+    },
+    {
+      "sName": "Demo Student 41",
+      "sEmail": "demo.student41@example.com",
+      "gender": "Male",
+      "skills": [
+        "CSS"
+      ],
+      "id": "7wshmkD4LlA"
+    },
+    {
+      "sName": "Demo Student 42",
+      "sEmail": "demo.student42@example.com",
+      "gender": "Female",
+      "skills": [
+        "HTML",
+        "CSS",
+        "JS"
+      ],
+      "id": "PwBSJqQoYG8"
+    },
+    {
+      "sName": "Demo Student 43",
+      "sEmail": "demo.student43@example.com",
+      "gender": "Male",
+      "skills": [
+        "HTML"
+      ],
+      "id": "uOGZVgYruns"
+    },
+    {
+      "sName": "Demo Student 44",
+      "sEmail": "demo.student44@example.com",
+      "gender": "Female",
+      "skills": [
+        "CSS"
+      ],
+      "id": "W3CAALQB1es"
+    },
+    {
+      "sName": "Demo Student 45",
+      "sEmail": "demo.student45@example.com",
+      "gender": "Male",
+      "skills": [
+        "HTML",
+        "CSS",
+        "JS"
+      ],
+      "id": "ACnjGiIqCIk"
+    },
+    {
+      "sName": "Demo Student 46",
+      "sEmail": "demo.student46@example.com",
+      "gender": "Female",
+      "skills": [
+        "HTML"
+      ],
+      "id": "7nt50q6CU_8"
+    },
+    {
+      "sName": "Demo Student 47",
+      "sEmail": "demo.student47@example.com",
+      "gender": "Male",
+      "skills": [
+        "CSS"
+      ],
+      "id": "4wF21Fg7Cio"
+    },
+    {
+      "sName": "Demo Student 48",
+      "sEmail": "demo.student48@example.com",
+      "gender": "Female",
+      "skills": [
+        "HTML",
+        "CSS",
+        "JS"
+      ],
+      "id": "MfgLEE0NskY"
+    },
+    {
+      "sName": "Demo Student 49",
+      "sEmail": "demo.student49@example.com",
+      "gender": "Male",
+      "skills": [
+        "HTML"
+      ],
+      "id": "LtaRC6-kM6c"
+    },
+    {
+      "sName": "Demo Student 50",
+      "sEmail": "demo.student50@example.com",
+      "gender": "Female",
+      "skills": [
+        "CSS"
+      ],
+      "id": "uwy_PzlVrO8"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
